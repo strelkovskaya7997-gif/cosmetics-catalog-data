@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "name": "Увлажняющий крем для лица «Гиалурон»",
+    "brand": "Lumiere",
+    "category": "Уход за лицом",
+    "description": "Лёгкий крем с гиалуроновой кислотой на весь день. Увлажняет кожу, не оставляет липкой плёнки и подходит под макияж. Для нормального и сухого типа кожи.",
+    "price": 1290.0,
+    "imageUrl": "https://raw.githubusercontent.com/strelkovskaya7997-gif/cosmetics-catalog-data/refs/heads/main/images/images/product_1.png"
+  },
+  {
+    "id": 2,
+    "name": "Сыворотка с витамином C",
+    "brand": "Lumiere",
+    "category": "Уход за лицом",
+    "description": "Концентрированная сыворотка с 10% витамина C. Выравнивает тон кожи, придаёт сияние и помогает бороться с пигментацией. Наносить утром перед кремом.",
+    "price": 1890.0,
+    "imageUrl": "https://raw.githubusercontent.com/strelkovskaya7997-gif/cosmetics-catalog-data/refs/heads/main/images/images/product_2.png"
+  },
+  {
+    "id": 3,
+    "name": "Мицеллярная вода «Нежность»",
+    "brand": "PureSkin",
+    "category": "Очищение",
+    "description": "Мягко удаляет макияж и загрязнения, не пересушивает кожу. Не требует смывания. Подходит для чувствительной кожи и области вокруг глаз.",
+    "price": 520.0,
+    "imageUrl": "https://raw.githubusercontent.com/strelkovskaya7997-gif/cosmetics-catalog-data/refs/heads/main/images/images/product_3.png"
+  },
+  {
+    "id": 4,
+    "name": "Гель для умывания с зелёным чаем",
+    "brand": "PureSkin",
+    "category": "Очищение",
+    "description": "Освежающий гель с экстрактом зелёного чая. Глубоко очищает поры, контролирует жирный блеск. Подходит для комбинированной и жирной кожи.",
+    "price": 480.0,
+    "imageUrl": "https://raw.githubusercontent.com/strelkovskaya7997-gif/cosmetics-catalog-data/refs/heads/main/images/images/product_4.png"
+  },
+  {
+    "id": 5,
+    "name": "Тональный крем «Натуральный тон»",
+    "brand": "Belle Aura",
+    "category": "Макияж",
+    "description": "Лёгкое покрытие со средней плотностью и естественным финишем. Содержит SPF 15, держится до 12 часов. Доступно 8 оттенков.",
+    "price": 1450.0,
+    "imageUrl": "https://raw.githubusercontent.com/strelkovskaya7997-gif/cosmetics-catalog-data/refs/heads/main/images/images/product_5.png"
+  },
+  {
+    "id": 6,
+    "name": "Тушь для ресниц «Объём XL»",
+    "brand": "Belle Aura",
+    "category": "Макияж",
+    "description": "Подчёркивает объём и длину ресниц без комочков. Водостойкая формула, силиконовая щёточка. Цвет: глубокий чёрный.",
+    "price": 790.0,
+    "imageUrl": "https://raw.githubusercontent.com/strelkovskaya7997-gif/cosmetics-catalog-data/refs/heads/main/images/images/product_6.png"
+  },
+  {
+    "id": 7,
+    "name": "Помада матовая «Бархат»",
+    "brand": "Belle Aura",
+    "category": "Макияж",
+    "description": "Насыщенный цвет и комфортная матовая текстура, не сушит губы. Стойкость до 8 часов. Оттенок: «Спелая вишня».",
+    "price": 690.0,
+    "imageUrl": "https://raw.githubusercontent.com/strelkovskaya7997-gif/cosmetics-catalog-data/refs/heads/main/images/images/product_7.png"
+  },
+  {
+    "id": 8,
+    "name": "Палетка теней «Закат», 12 оттенков",
+    "brand": "Belle Aura",
+    "category": "Макияж",
+    "description": "Тёплые матовые и шиммерные оттенки для дневного и вечернего макияжа. Пигментированные тени, которые легко растушёвываются и не осыпаются.",
+    "price": 1650.0,
+    "imageUrl": "https://raw.githubusercontent.com/strelkovskaya7997-gif/cosmetics-catalog-data/refs/heads/main/images/images/product_8.png"
+  },
+  {
+    "id": 9,
+    "name": "Шампунь для окрашенных волос",
+    "brand": "Silk Roots",
+    "category": "Волосы",
+    "description": "Бережно очищает и сохраняет яркость цвета. С кератином и маслом аргании. Не содержит сульфатов.",
+    "price": 640.0,
+    "imageUrl": "https://raw.githubusercontent.com/strelkovskaya7997-gif/cosmetics-catalog-data/refs/heads/main/images/images/product_9.png"
+  },
+  {
+    "id": 10,
+    "name": "Маска для волос «Восстановление»",
+    "brand": "Silk Roots",
+    "category": "Волосы",
+    "description": "Интенсивная маска для повреждённых и ослабленных волос. Питает по всей длине, делает волосы гладкими и блестящими. Выдерживать 5–10 минут.",
+    "price": 890.0,
+    "imageUrl": "https://raw.githubusercontent.com/strelkovskaya7997-gif/cosmetics-catalog-data/refs/heads/main/images/images/product_10.png"
+  },
+  {
+    "id": 11,
+    "name": "Масло для тела «Миндаль»",
+    "brand": "Natura Bloom",
+    "category": "Уход за телом",
+    "description": "Питательное масло для тела с миндальным маслом и витамином E. Быстро впитывается, делает кожу мягкой и бархатистой.",
+    "price": 750.0,
+    "imageUrl": "https://raw.githubusercontent.com/strelkovskaya7997-gif/cosmetics-catalog-data/refs/heads/main/images/images/product_11.png"
+  },
+  {
+    "id": 12,
+    "name": "Крем для рук «Шелк»",
+    "brand": "Natura Bloom",
+    "category": "Уход за телом",
+    "description": "Компактный крем для частого использования. Смягчает и защищает кожу рук, не оставляет жирного блеска. Объём 75 мл.",
+    "price": 320.0,
+    "imageUrl": "https://raw.githubusercontent.com/strelkovskaya7997-gif/cosmetics-catalog-data/refs/heads/main/images/images/product_12.png"
+  },
+  {
+    "id": 13,
+    "name": "Солнцезащитный крем SPF 50",
+    "brand": "SunGuard",
+    "category": "Защита от солнца",
+    "description": "Лёгкий флюид с широким спектром защиты от UVA/UVB. Не оставляет белых следов, подходит для ежедневного использования под макияж.",
+    "price": 1100.0,
+    "imageUrl": "https://raw.githubusercontent.com/strelkovskaya7997-gif/cosmetics-catalog-data/refs/heads/main/images/images/product_13.png"
+  },
+  {
+    "id": 14,
+    "name": "Ночной крем с ретинолом",
+    "brand": "Lumiere",
+    "category": "Уход за лицом",
+    "description": "Интенсивный ночной уход, который помогает разгладить мелкие морщины и обновить кожу. Наносить вечером, не использовать при беременности.",
+    "price": 2490.0,
+    "imageUrl": "https://raw.githubusercontent.com/strelkovskaya7997-gif/cosmetics-catalog-data/refs/heads/main/images/images/product_14.png"
+  },
+  {
+    "id": 15,
+    "name": "Парфюмерная вода «Белый цветок»",
+    "brand": "Maison Fleur",
+    "category": "Парфюмерия",
+    "description": "Нежный цветочный аромат с нотами жасмина, пиона и белого мускуса. Устойчивость до 6 часов. Объём 50 мл.",
+    "price": 3890.0,
+    "imageUrl": "https://raw.githubusercontent.com/strelkovskaya7997-gif/cosmetics-catalog-data/refs/heads/main/images/images/product_15.png"
+  }
+]
